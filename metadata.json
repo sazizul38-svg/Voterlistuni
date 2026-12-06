@@ -1,0 +1,8 @@
+{
+  "name": "ভোটার তথ্য অনুসন্ধান  Universal ",
+  "description": "অফলাইন-সাপোর্টেড মোবাইল-বান্ধব ভোটার তথ্য অনুসন্ধান ওয়েব অ্যাপ — বাংলা ও ইংরেজি সংখ্যায় তাৎক্ষণিক সার্চ সুবিধা।",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
